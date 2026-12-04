@@ -1,4 +1,4 @@
-# ASCII 3D Christmas Tree
+# 3D Christmas Tree
 
 A rotating, growing, decorated Christmas tree rendered as colored ASCII (pygame + numpy).
 It grows from nothing, then adds gifts, a garland, a star, blinking lights and ornaments,
