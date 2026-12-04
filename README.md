@@ -17,10 +17,6 @@ macOS / Linux:
 ## Controls
 SPACE pause | R restart | C code panel on/off | S screenshot | ESC quit
 
-## Options
-    py christmas_tree.py --font 12        bigger text / window
-    py christmas_tree.py --no-code        hide the scrolling code panel
-    py christmas_tree.py --handle yourname  name shown in the HUD
 
 ## What's in it
 - Tree builds itself out of random code characters that lock into place
